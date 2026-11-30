@@ -9,56 +9,25 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+[Download my CV (PDF)]({{ base_path }}/files/Yuning_Zhang_CV.pdf)
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+## Education
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+- M.S. in Telecommunications, University of Maryland, College Park, 2024–2025
+- M.A. in Digital Asset and Media Management, King's College London, 2019–2020
+- B.Eng. in Digital Media Technology, Communication University of China, 2015–2019
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+## Research
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+- Independent research on how AI vendors revised their advice on communicating with language models, 2026–present
+- Research Assistant, Professor Ang Li's Lab, University of Maryland, 2024–present
+
+## Teaching
+
+- Teaching Assistant, University of Maryland, Fall 2024
+
+## Media industry
+
+- Producer, Zhejiang Media Group, Children's Channel, 2022–2023
+- Branded Content Producer (2021) and Intern (2020), Tencent News
+- Summer Intern, China Central Television (CCTV), 2017 and 2018
