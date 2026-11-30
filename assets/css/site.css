@@ -74,3 +74,8 @@ html body #main .page__inner-wrap { padding-left: 0 !important; padding-right: 0
   html body .page__content { font-size: 1rem; }
   html body .page__title { font-size: 1.9rem; }
 }
+
+/* Larger sidebar text under the photo. */
+html body .author__name { font-size: 1.25rem; }
+html body .author__bio { font-size: 0.95rem; line-height: 1.4; }
+html body .author__urls li, html body .author__urls a { font-size: 0.95rem; }
