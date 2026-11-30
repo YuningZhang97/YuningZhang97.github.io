@@ -23,7 +23,7 @@ html body .masthead__menu-item--lg { letter-spacing: -0.02em; }
 html body .page__title { font-size: clamp(2rem, 2.6vw, 2.65rem); line-height: 1.2; margin-bottom: 1.15rem; }
 html body .page__content { font-size: 1.065rem; line-height: 1.55; }
 html body .page__content h2 {
-  font-size: clamp(1.4rem, 1.7vw, 1.8rem); line-height: 1.3;
+  font-size: 1.3rem; line-height: 1.3;
   padding-bottom: 0.38em; margin-top: 1.9em; margin-bottom: 0.75em;
 }
 html body .page__content h3 { font-size: 1.24rem; line-height: 1.4; }
