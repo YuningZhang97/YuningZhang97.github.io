@@ -95,3 +95,7 @@ html body .pub-authors strong { color: var(--global-text-color); }
 html body .pub-links { margin-top: 0.5rem; display: flex; gap: 0.5rem; }
 html body .pub-links a { font-size: 0.82rem; font-weight: 600; text-decoration: none; border: 1px solid var(--global-border-color, #ddd); border-radius: 4px; padding: 0.15rem 0.6rem; color: var(--global-text-color); }
 @media (max-width: 40em) { html body .pub-card { flex-direction: column; gap: 0.5rem; } html body .pub-venue { flex: none; } }
+
+/* Darker grey for secondary text so it reads easily. */
+html body .pub-authors, html body .pubs-note, html body .cv-note { color: #555 !important; }
+html body .pub-venue { color: #333; background: #e8ebef; }
