@@ -9,9 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
-[Email](mailto:yuning@umd.edu) · [Google Scholar](https://scholar.google.com/citations?user=h1jAorwAAAAJ) · [GitHub](https://github.com/YuningZhang97) · [Download PDF]({{ base_path }}/files/Yuning_Zhang_CV.pdf)
-
-*Last updated: November 2026*
+<div class="cv-links"><a href="mailto:yuning@umd.edu">Email</a><a href="https://scholar.google.com/citations?user=h1jAorwAAAAJ">Google Scholar</a><a href="https://github.com/YuningZhang97">GitHub</a><a href="{{ base_path }}/files/Yuning_Zhang_CV.pdf">Download PDF</a></div>
+<p class="cv-note">Last updated: November 2026</p>
 
 ## Education
 
@@ -36,15 +35,17 @@ redirect_from:
 
 ## Publications
 
-- **HeteroVDiff: Pipelining video diffusion across mobile NPU and GPU with shared weights**<br>
-  Z. Shen, Z. Wang, Y. He, G. Sun, **Y. Zhang**, Y. Wang, W. Ye, A. Li<br>
-  *arXiv preprint*, 2026. [arXiv](https://arxiv.org/abs/2610.16244)
-- **EdgeLoRA: An efficient multi-tenant LLM serving system on edge devices**<br>
-  Z. Shen, Y. He, Z. Wang, **Y. Zhang**, G. Sun, W. Ye, A. Li<br>
-  *MobiSys 2025*. [Paper](https://doi.org/10.1145/3711875.3729141) · [arXiv](https://arxiv.org/abs/2507.01438)
-- **NeuroSymAD: A neuro-symbolic framework for interpretable Alzheimer's disease diagnosis**<br>
-  Y. He, Z. Wang, **Y. Zhang**, T. Dan, T. Chen, G. Wu, A. Li<br>
-  *arXiv preprint*, 2025. [arXiv](https://arxiv.org/abs/2503.00510)
-- **An improved scheme of initial radius selection in SD algorithm under the low SNR**<br>
-  J. Li, Z. Wang, J. Deng, **Y. Zhang**<br>
-  *IEEE ICOIP 2017*. [Paper](https://ieeexplore.ieee.org/document/8030687)
+<div class="pub-list">
+<p><strong>HeteroVDiff: Pipelining video diffusion across mobile NPU and GPU with shared weights</strong><br>
+Z. Shen, Z. Wang, Y. He, G. Sun, <strong>Y. Zhang</strong>, Y. Wang, W. Ye, A. Li<br>
+<a href="https://arxiv.org/abs/2610.16244">arXiv:2610.16244</a> (preprint, 2026)</p>
+<p><strong>EdgeLoRA: An efficient multi-tenant LLM serving system on edge devices</strong><br>
+Z. Shen, Y. He, Z. Wang, <strong>Y. Zhang</strong>, G. Sun, W. Ye, A. Li<br>
+MobiSys 2025 · <a href="https://doi.org/10.1145/3711875.3729141">Paper</a> · <a href="https://arxiv.org/abs/2507.01438">arXiv</a></p>
+<p><strong>NeuroSymAD: A neuro-symbolic framework for interpretable Alzheimer's disease diagnosis</strong><br>
+Y. He, Z. Wang, <strong>Y. Zhang</strong>, T. Dan, T. Chen, G. Wu, A. Li<br>
+<a href="https://arxiv.org/abs/2503.00510">arXiv:2503.00510</a> (preprint, 2025)</p>
+<p><strong>An improved scheme of initial radius selection in SD algorithm under the low SNR</strong><br>
+J. Li, Z. Wang, J. Deng, <strong>Y. Zhang</strong><br>
+IEEE ICOIP 2017 · <a href="https://ieeexplore.ieee.org/document/8030687">Paper</a></p>
+</div>

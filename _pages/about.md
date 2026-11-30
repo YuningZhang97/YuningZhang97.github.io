@@ -7,7 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a research assistant in an AI lab at the University of Maryland, and I came to research from China's media industry. I study how people learn to communicate with AI as models keep changing, and who falls behind. I combine computational methods with surveys, interviews and content analysis.
+I am a research assistant in an AI lab at the University of Maryland, and I came to research from China's media industry. AI companies keep revising their advice on how to write prompts as their models change, so what people learned last year may not work this year. I study how people learn to communicate with AI under these conditions, and who falls behind. I combine computational methods with surveys, interviews and content analysis.
+
+**Research interests:** Human–machine communication · AI literacy · Learning sciences · Digital inequality · Computational social science
 
 ## Questions I'm interested in
 
@@ -17,7 +19,7 @@ I am a research assistant in an AI lab at the University of Maryland, and I came
 
 ## Current research
 
-My current study traces how OpenAI, Anthropic and Google revised their prompting guides from 2022 to 2026. It finds that the guides moved toward the kind of clear instructions one would give a capable colleague. [Code and data](https://github.com/YuningZhang97/prompting-guides-accommodation)
+My current study traces how OpenAI, Anthropic and Google revised the official guides that teach users how to write prompts, from 2022 to 2026. It finds that the guides moved toward the kind of clear instructions one would give a capable colleague. [Code and data](https://github.com/YuningZhang97/prompting-guides-accommodation)
 
 ## Outside of research
 
