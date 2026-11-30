@@ -34,3 +34,43 @@ html body .cv-links { display: flex; flex-wrap: wrap; gap: 0.65rem 1.4rem; margi
 html body .cv-links a { text-decoration: underline; text-underline-offset: 3px; }
 html body .cv-note { color: var(--global-text-color-light); font-size: 0.91rem; }
 html body .pub-list p { margin: 0 0 1.05rem; line-height: 1.55; }
+
+/* Page width and two-column layout (sidebar + content), as on the reference site. */
+:root { --site-max-width: 1780px; --site-gutter: clamp(22px, 3.6vw, 68px); }
+html body .masthead__inner-wrap, html body #main {
+  max-width: var(--site-max-width) !important; width: 100%; box-sizing: border-box;
+  margin-left: auto !important; margin-right: auto !important;
+  padding-left: var(--site-gutter) !important; padding-right: var(--site-gutter) !important;
+}
+html body #main { margin-top: 2.2rem; }
+html body #main .page__inner-wrap, html body #main .page__content { width: 100% !important; max-width: none !important; box-sizing: border-box; }
+html body #main .page__inner-wrap { padding-left: 0 !important; padding-right: 0 !important; }
+@media (min-width: 64em) {
+  html body #main {
+    display: grid; grid-template-columns: clamp(205px, 16vw, 250px) minmax(0, 1fr);
+    column-gap: clamp(36px, 3.7vw, 66px); align-items: start;
+  }
+  html body #main > .sidebar {
+    grid-column: 1; position: sticky !important; top: 96px; float: none !important;
+    width: 100% !important; max-width: none !important; height: auto !important;
+    overflow: visible !important; margin: 0 !important; padding: 0 !important; opacity: 1;
+  }
+  html body #main > .page, html body #main > .archive {
+    grid-column: 2; display: block; float: none !important; width: 100% !important;
+    max-width: none !important; margin: 0 !important; padding: 0 !important; clear: none !important; min-width: 0;
+  }
+  html body #main .author__avatar { margin-left: 0 !important; }
+  html body #main .author__avatar img { max-width: 174px; }
+}
+@media (max-width: 63.999em) {
+  html body #main > .sidebar, html body #main > .page, html body #main > .archive {
+    float: none !important; width: 100% !important; max-width: 100% !important;
+    margin-left: 0 !important; padding-left: 0 !important; padding-right: 0 !important;
+  }
+  html body #main > .sidebar { position: relative !important; height: auto !important; overflow: visible !important; padding-top: 0 !important; }
+}
+@media (max-width: 40em) {
+  html body #main { margin-top: 1.35rem; }
+  html body .page__content { font-size: 1rem; }
+  html body .page__title { font-size: 1.9rem; }
+}
