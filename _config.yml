@@ -23,7 +23,7 @@ repository               : "YuningZhang97/YuningZhang97.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : # photo to be added, e.g. "yuning.jpg" in /images/
+  avatar           : "yuning.jpg"
   name             : "Yuning Zhang"
   pronouns         : # example: "she/her"  
   bio              : "Research Assistant, University of Maryland"
