@@ -5,32 +5,44 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<p class="pubs-note">Papers and preprints, arranged by year. You can also find them on <a href="https://scholar.google.com/citations?user=h1jAorwAAAAJ">Google Scholar</a>.</p>
 
+<h2 class="pubs-year">2026</h2>
+<div class="pub-card">
+  <span class="pub-venue">arXiv</span>
+  <div class="pub-body">
+    <div class="pub-title">HeteroVDiff: Pipelining Video Diffusion across Mobile NPU and GPU with Shared Weights</div>
+    <div class="pub-authors">Zheyu Shen, Ziyao Wang, Yexiao He, Guoheng Sun, <strong>Yuning Zhang</strong>, Yiting Wang, Wanghao Ye, Ang Li</div>
+    <div class="pub-links"><a href="https://arxiv.org/abs/2610.16244">Paper</a></div>
+  </div>
+</div>
 
+<h2 class="pubs-year">2025</h2>
+<div class="pub-card">
+  <span class="pub-venue">MobiSys</span>
+  <div class="pub-body">
+    <div class="pub-title">EdgeLoRA: An Efficient Multi-Tenant LLM Serving System on Edge Devices</div>
+    <div class="pub-authors">Zheyu Shen, Yexiao He, Ziyao Wang, <strong>Yuning Zhang</strong>, Guoheng Sun, Wanghao Ye, Ang Li</div>
+    <div class="pub-links"><a href="https://doi.org/10.1145/3711875.3729141">Paper</a><a href="https://arxiv.org/abs/2507.01438">arXiv</a></div>
+  </div>
+</div>
+<div class="pub-card">
+  <span class="pub-venue">arXiv</span>
+  <div class="pub-body">
+    <div class="pub-title">NeuroSymAD: A Neuro-Symbolic Framework for Interpretable Alzheimer's Disease Diagnosis</div>
+    <div class="pub-authors">Yexiao He, Ziyao Wang, <strong>Yuning Zhang</strong>, Tingting Dan, Tianlong Chen, Guorong Wu, Ang Li</div>
+    <div class="pub-links"><a href="https://arxiv.org/abs/2503.00510">Paper</a></div>
+  </div>
+</div>
 
+<h2 class="pubs-year">2017</h2>
+<div class="pub-card">
+  <span class="pub-venue">IEEE ICOIP</span>
+  <div class="pub-body">
+    <div class="pub-title">An Improved Scheme of Initial Radius Selection in SD Algorithm under the Low SNR</div>
+    <div class="pub-authors">J. Li, Z. Wang, J. Deng, <strong>Yuning Zhang</strong></div>
+    <div class="pub-links"><a href="https://ieeexplore.ieee.org/document/8030687">Paper</a></div>
+  </div>
+</div>

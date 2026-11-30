@@ -82,3 +82,16 @@ html body .author__urls li, html body .author__urls a { font-size: 0.95rem; }
 
 /* Footer follows the content instead of staying fixed over the bottom of the window. */
 html body .page__footer { position: relative !important; bottom: auto !important; clear: both; width: 100%; }
+
+/* Publications page: year groups and simple cards. */
+html body .pubs-note { color: var(--global-text-color-light); font-size: 0.95rem; }
+html body .archive h2.pubs-year { font-size: 1.6rem; margin: 1.6rem 0 0.9rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--global-border-color, #e5e5e5); }
+html body .pub-card { display: flex; gap: 1.2rem; align-items: flex-start; border: 1px solid var(--global-border-color, #e5e5e5); border-radius: 8px; padding: 1rem 1.2rem; margin-bottom: 0.9rem; }
+html body .pub-venue { flex: 0 0 96px; text-align: center; font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.4rem; border-radius: 4px; background: #eef1f4; color: #4a5560; }
+html body .pub-body { min-width: 0; }
+html body .pub-title { font-family: var(--font-body) !important; font-weight: 600; font-size: 1.05rem; line-height: 1.4; color: var(--global-text-color); }
+html body .pub-authors { font-size: 0.93rem; color: var(--global-text-color-light); margin-top: 0.25rem; }
+html body .pub-authors strong { color: var(--global-text-color); }
+html body .pub-links { margin-top: 0.5rem; display: flex; gap: 0.5rem; }
+html body .pub-links a { font-size: 0.82rem; font-weight: 600; text-decoration: none; border: 1px solid var(--global-border-color, #ddd); border-radius: 4px; padding: 0.15rem 0.6rem; color: var(--global-text-color); }
+@media (max-width: 40em) { html body .pub-card { flex-direction: column; gap: 0.5rem; } html body .pub-venue { flex: none; } }
