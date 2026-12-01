@@ -23,7 +23,7 @@ html body .masthead__menu-item--lg { letter-spacing: -0.02em; }
 html body .page__title { font-size: 2rem; line-height: 1.2; margin-bottom: 1.15rem; }
 html body .page__content { font-size: 1.065rem; line-height: 1.55; }
 html body .page__content h2 {
-  font-size: 1.3rem; line-height: 1.3;
+  font-size: 1.2rem; line-height: 1.3;
   padding-bottom: 0.38em; margin-top: 1.9em; margin-bottom: 0.75em;
 }
 html body .page__content h3 { font-size: 1.24rem; line-height: 1.4; }
@@ -89,7 +89,7 @@ html body .archive h2.pubs-year { font-size: 1.2rem; margin: 1.6rem 0 0.9rem; pa
 html body .pub-card { display: flex; gap: 1.2rem; align-items: flex-start; border: 1px solid var(--global-border-color, #e5e5e5); border-radius: 8px; padding: 1rem 1.2rem; margin-bottom: 0.9rem; }
 html body .pub-venue { flex: 0 0 96px; text-align: center; font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.4rem; border-radius: 4px; background: #eef1f4; color: #4a5560; }
 html body .pub-body { min-width: 0; }
-html body .pub-title { font-family: var(--font-body) !important; font-weight: 600; font-size: 1.05rem; line-height: 1.4; color: var(--global-text-color); }
+html body .pub-title { font-family: var(--font-body) !important; font-weight: 600; font-size: 1.065rem; line-height: 1.4; color: var(--global-text-color); }
 html body .pub-authors { font-size: 0.93rem; color: var(--global-text-color-light); margin-top: 0.25rem; }
 html body .pub-authors strong { color: var(--global-text-color); }
 html body .pub-links { margin-top: 0.5rem; display: flex; gap: 0.5rem; }
@@ -100,3 +100,11 @@ html body .pub-links a { font-size: 0.82rem; font-weight: 600; text-decoration: 
 html body .pub-authors, html body .pubs-note, html body .cv-note { color: #555 !important; }
 html body .pub-venue { color: #333; background: #e8ebef; }
 
+
+/* Same body and section-heading sizes on archive pages (CV, Publications) as on the home page. */
+html body .archive { font-size: 1.065rem; line-height: 1.55; }
+html body .archive h2 { font-size: 1.2rem; }
+/* Research page figure */
+html body .research-fig { margin: 1.2rem 0 1.4rem; }
+html body .research-fig img { width: 100%; max-width: 760px; height: auto; display: block; }
+html body .research-fig figcaption { font-size: 0.93rem; color: #555; margin-top: 0.5rem; line-height: 1.45; }
