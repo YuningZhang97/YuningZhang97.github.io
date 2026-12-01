@@ -4,17 +4,18 @@ title: "Research"
 author_profile: true
 ---
 
-AI companies publish guides that teach users how to write prompts, and they revise these guides as their models change. Advice recommended one year can be withdrawn the next. In 2024, for example, Anthropic's guide told users to write the opening words of Claude's answer themselves. By 2026 the same guide said this was no longer supported.
+My research asks how people learn to use communicative AI when it keeps changing. It has three parts.
 
-My current study traces how OpenAI, Anthropic and Google revised their guides from 2022 to 2026. I collected archived versions of each guide and followed 797 recommendations across these versions. I sorted each recommendation into one of two kinds. General communication is information that any capable partner would need, such as the purpose of a task. Machine-specific accommodation is advice that a human colleague would not need, such as telling the model to "think step-by-step."
+## What is worth learning <span class="research-status">ongoing</span>
 
-Machine-specific accommodation was always a minority of the advice, and its share fell at all three companies (Figure 1). At OpenAI, for example, it fell from 24% in late 2024 to 3% in late 2026. More than half of the withdrawn machine-specific advice was explicitly retracted. Overall, the guides moved toward the kind of clear instructions one would give a capable colleague, but every guide still contains some advice written only for machines.
+AI companies publish official guides on how to write prompts, and they revise these guides as their models change. My current study traces how OpenAI, Anthropic and Google revised their guides from 2022 to 2026, and which advice they kept or withdrew. Next, I plan to test prompts written with this advice on newer models to see which practices stay useful.
 
-<figure class="research-fig">
-  <img src="/images/research-fig1.png" alt="Line chart of the share of machine-specific accommodation in the general prompting guides of OpenAI, Anthropic and Google, 2022 to 2026">
-  <figcaption><em>Figure 1.</em> Share of machine-specific accommodation in each company's general prompting guide, by half-year, 2022H2–2026H2.</figcaption>
-</figure>
+<p class="research-note">Manuscript in preparation · <a href="https://github.com/YuningZhang97/prompting-guides-accommodation">Code and data</a></p>
 
-These changes raise questions about the people who rely on the guides. Do users notice when advice is withdrawn, and who keeps using advice that no longer applies? Next, I plan to follow users across model updates to answer these questions.
+## Where people learn it <span class="research-status">planned</span>
 
-[Code and data](https://github.com/YuningZhang97/prompting-guides-accommodation)
+People also learn how to use AI from tutorials and social media. I plan to trace how the companies' advice spreads to these sources, and whether advice that the companies have withdrawn keeps circulating.
+
+## Who adjusts, and why <span class="research-status">planned</span>
+
+I plan to follow the same users across model updates. Using surveys, interviews and tasks in which people write prompts and explain their choices, I want to see how they change the way they communicate with AI, and why some groups adjust more slowly than others.

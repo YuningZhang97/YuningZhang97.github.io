@@ -104,7 +104,6 @@ html body .pub-venue { color: #333; background: #e8ebef; }
 /* Same body and section-heading sizes on archive pages (CV, Publications) as on the home page. */
 html body .archive { font-size: 1.065rem; line-height: 1.55; }
 html body .archive h2 { font-size: 1.2rem; }
-/* Research page figure */
-html body .research-fig { margin: 1.2rem 0 1.4rem; }
-html body .research-fig img { width: 100%; max-width: 760px; height: auto; display: block; }
-html body .research-fig figcaption { font-family: var(--font-body) !important; font-size: 0.93rem; color: #555; margin-top: 0.5rem; line-height: 1.45; }
+/* Research page status labels */
+html body .research-status { font-family: var(--font-body); font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: #555; background: #eef1f4; border-radius: 4px; padding: 0.12rem 0.45rem; margin-left: 0.5rem; vertical-align: middle; }
+html body .research-note { font-size: 0.93rem; color: #555; }
