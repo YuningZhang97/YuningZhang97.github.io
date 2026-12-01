@@ -1,10 +1,10 @@
 # Links in the header of the website, in order.
 main:
-  - title: "Publications"
-    url: /publications/
-
   - title: "Research"
     url: /research/
+
+  - title: "Publications"
+    url: /publications/
 
   - title: "CV"
     url: /cv/
