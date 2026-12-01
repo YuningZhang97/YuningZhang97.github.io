@@ -23,4 +23,4 @@ My current study traces how OpenAI, Anthropic and Google revised the official gu
 
 ## Outside of research
 
-Table tennis (women's team captain, CUC) · Skiing · Chinese bamboo flute · Reading novels · Travel
+Table tennis · Skiing · Chinese bamboo flute · Reading novels · Travel
