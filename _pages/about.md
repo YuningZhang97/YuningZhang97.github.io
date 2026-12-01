@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a research assistant in an AI lab at the University of Maryland. I study how people learn to communicate with AI tools such as ChatGPT, and why some people keep up as new models are released while others fall behind. I combine computational methods with surveys, interviews and content analysis.
+I am a research assistant in an AI lab at the University of Maryland. I study how people learn to use communicative AI such as ChatGPT, and how they update what they know when new versions change what works. I am especially interested in who finds this harder, and why. I combine computational methods with surveys, interviews and content analysis.
 
 **Research interests:** Human–machine communication · AI literacy · Learning sciences · Digital inequality · Computational social science
 
