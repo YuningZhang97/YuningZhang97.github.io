@@ -99,3 +99,13 @@ html body .pub-links a { font-size: 0.82rem; font-weight: 600; text-decoration: 
 /* Darker grey for secondary text so it reads easily. */
 html body .pub-authors, html body .pubs-note, html body .cv-note { color: #555 !important; }
 html body .pub-venue { color: #333; background: #e8ebef; }
+
+/* study cat (sidebar, desktop only) */
+.study-cat { display: none; }
+@media (min-width: 64em) {
+  .study-cat { display: block; width: 100%; max-width: 168px; margin: 1.6rem 0 0 0; }
+  .study-cat svg { width: 100%; height: auto; display: block; overflow: visible; }
+}
+.study-cat .sc-tail { transform-box: view-box; transform-origin: 158px 160px; animation: sc-tail 4s ease-in-out infinite; }
+@keyframes sc-tail { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(12deg); } }
+@media (prefers-reduced-motion: reduce) { .study-cat .sc-tail { animation: none; } }
