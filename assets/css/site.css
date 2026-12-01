@@ -107,3 +107,4 @@ html body .archive h2 { font-size: 1.2rem; }
 /* Research page status labels */
 html body .research-status { font-family: var(--font-body); font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: #555; background: #eef1f4; border-radius: 4px; padding: 0.12rem 0.45rem; margin-left: 0.5rem; vertical-align: middle; }
 html body .research-note { font-size: 0.93rem; color: #555; }
+html body .page__content .more-link { padding-left: 40px; }
