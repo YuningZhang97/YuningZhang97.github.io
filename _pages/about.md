@@ -27,4 +27,4 @@ My current study traces how OpenAI, Anthropic and Google revised their official 
 
 ## Outside of research
 
-Table tennis · Skiing · Chinese bamboo flute · Reading novels · Travel
+Table tennis · Skiing · Travel
