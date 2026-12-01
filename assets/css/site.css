@@ -103,7 +103,8 @@ html body .pub-venue { color: #333; background: #e8ebef; }
 /* study cat (sidebar, desktop only) */
 .study-cat { display: none; }
 @media (min-width: 64em) {
-  .study-cat { display: block; width: 100%; max-width: 168px; margin: 1.6rem 0 0 0; }
+  html body #main .author__avatar { position: relative; width: fit-content; }
+  .study-cat { display: block; position: absolute; right: -18px; bottom: -4px; width: 78px; pointer-events: none; }
   .study-cat svg { width: 100%; height: auto; display: block; overflow: visible; }
 }
 .study-cat .sc-tail { transform-box: view-box; transform-origin: 158px 160px; animation: sc-tail 4s ease-in-out infinite; }

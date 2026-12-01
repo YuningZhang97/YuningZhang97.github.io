@@ -13,6 +13,7 @@
     {% else %}
     	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}"  fetchpriority="high" />
     {% endif %}
+    {% include study-cat.html %}
   </div>
 
   <div class="author__content">
@@ -174,5 +175,4 @@
       {% endif %}      
     </ul>
   </div>
-  {% include study-cat.html %}
 </div>
